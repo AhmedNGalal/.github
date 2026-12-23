@@ -1,0 +1,39 @@
+name: AI Engineering Task
+description: Structured specification safe for AI agent pickup once labeled ai/ready
+title: "[AI Task] "
+labels: [type/feature, status/triage]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal & Context
+      description: Clear problem statement and expected outcome.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Allowed & Forbidden Paths
+      placeholder: |
+        Allowed: src/feature/, tests/test_feature.py
+        Forbidden: .github/workflows/, .gates/, CODEOWNERS
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance Criteria & Verification
+      placeholder: |
+        - [ ] Unit tests cover happy path and edge cases
+        - [ ] No new lint/security suppressions
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - priority/P2-medium
+        - priority/P1-high
+        - priority/P0-critical
+        - priority/P3-low

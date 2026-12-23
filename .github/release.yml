@@ -1,0 +1,12 @@
+changelog:
+  categories:
+    - title: "Security & Hardening"
+      labels: [type/security, area/security]
+    - title: "Features"
+      labels: [type/feature]
+    - title: "Bug Fixes & Hotfixes"
+      labels: [type/bug, type/hotfix]
+    - title: "Dependencies"
+      labels: [area/deps]
+    - title: "Maintenance & Refactors"
+      labels: [type/chore, type/refactor, type/infra, type/docs]

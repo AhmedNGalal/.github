@@ -1,0 +1,17 @@
+name: Security / Hardening Task
+description: Track a non-sensitive security hardening task (never paste live secrets)
+title: "[Security] "
+labels: [type/security, area/security, priority/P1-high]
+body:
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk Description (No Secrets!)
+    validations:
+      required: true
+  - type: textarea
+    id: remediation
+    attributes:
+      label: Proposed Remediation & Verification
+    validations:
+      required: true
